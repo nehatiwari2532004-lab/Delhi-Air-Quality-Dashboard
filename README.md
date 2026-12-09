@@ -6,7 +6,7 @@ An interactive Power BI dashboard that analyses air quality readings from 14 mon
 
 - **Data:** about 2.9 million readings, 14 stations, March 2000 to November 2024
 - **Tool:** Microsoft Power BI (Power Query for cleaning, DAX for measures and calculated columns)
-- **File:** `Delhi_AQI_Dashboard.pbix`
+  
 
 ## Dashboard pages
 
@@ -60,8 +60,3 @@ The raw CSV is not included in this repository because of its size.
 - Station coverage is uneven (for example, Satyawati College stops reporting in 2018).
 - Station-level scatter plots use only 14 points, so they are hints, not proof. Correlation does not mean causation.
 
-## How to open
-
-1. Download `Delhi_AQI_Dashboard.pbix`
-2. Open it in Power BI Desktop (free for Windows)
-3. If it asks for the data source, point it to your copy of the CSV (Home > Transform data > Data source settings)
