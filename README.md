@@ -1,7 +1,7 @@
 # Delhi Air Quality Dashboard
 
 An interactive Power BI dashboard that analyses air quality readings from 14 monitoring stations across Delhi, to show where pollution is worst and what drives it.
-
+ - [Watch the demo on LinkedIn](https://lnkd.in/p/dKYceANK)
 ## Overview
 
 - **Data:** about 2.9 million readings, 14 stations, March 2000 to November 2024
